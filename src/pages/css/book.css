@@ -1,0 +1,72 @@
+.books-page {
+    padding: 30px;
+    max-width: 1400px;
+    margin: auto;
+}
+
+.books-page h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #212529;
+}
+
+.books-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 25px;
+}
+
+.book-card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+}
+
+.book-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.18);
+}
+
+.book-card a {
+    display: block;
+    height: 100%;
+    color: inherit;
+    text-decoration: none;
+}
+
+.book-card img {
+    width: 140px;
+    height: 200px;
+    object-fit: contain;
+    border-radius: 5px;
+}
+
+.book-card h3 {
+    font-size: 17px;
+    color: #212529;
+    margin: 15px 0 10px;
+    overflow-wrap: anywhere;
+}
+
+.book-card p {
+    color: #666;
+    font-size: 15px;
+}
+
+.no-cover {
+    width: 140px;
+    height: 200px;
+    margin: auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: #e9ecef;
+    border-radius: 5px;
+    color: #777;
+}
